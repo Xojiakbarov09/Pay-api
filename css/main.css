@@ -1,0 +1,229 @@
+
+@font-face {
+  font-display: swap; 
+  font-family: 'DM Serif Display'serif;
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/dm-serif-display-v17-latin-regular.woff2') format('woff2'); 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "serif";
+}
+
+.container {
+    width: 1110px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:15px 0 ;
+}
+
+.header-navbar {
+    margin-right: 400px;
+    display: flex;
+    gap: 35px;
+}
+
+.header-navbar>a {
+    font-family: 'DM Serif Display'serif;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #36536B;
+}
+
+
+.header-navbar>a:hover{
+    color: #BA4270;
+    transition: all 0.5s;
+    transform: scale(1.3);
+}
+
+.header-btn {
+    font-family: 'Dm Serif Display' serif;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -0.12px;
+    color: #fff;
+    width: 173px;
+    height: 48px;
+    border-radius: 25px;
+    border: 1px solid #BA4270;
+    background-color: #BA4270;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+
+.header-btn:hover {
+    background-color: transparent;
+    color: #BA4270;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 200px;
+    margin-top: 70px;
+    margin-bottom: 70px;
+}
+
+.hero-left>h2 {
+    width: 546px;
+    font-family: "DM Serif Display";
+    font-weight: 700;
+    font-size: 72px;
+    line-height: 72px;
+    letter-spacing: -0.55px;
+    color: #36536B;
+    padding: 0 0 8px;
+}
+
+.hero-left > p {
+    font-family: P"DM Serif Display";
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #6C8294;
+}
+
+.hero-left > span {
+    font-family: Public Sans;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+    color: #36536B;
+}
+
+.work-section {
+    background-color: #1B262F;
+    text-align: center;
+    color: #fff;
+    padding: 100px 0;
+}
+
+.work > h2 {
+    font-family: DM Serif Display;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 56px;
+    letter-spacing: -0.37px;
+    margin-bottom: 25px;
+}
+
+.work > p {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    margin-bottom: 25px;
+}
+
+.work > button {
+    width: 136px;
+    font-family: Public Sans;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -0.12px;
+    padding: 20px 15px;
+    border-radius: 35px;
+    border: 1px solid white;
+    background-color: transparent;
+    color: white;
+}
+
+.easy {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.right-easy > h2 {
+    font-family: DM Serif Display;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+    letter-spacing: -0.37px;
+    width: 445px;
+    color: #36536B;
+    margin-bottom: 10px;
+}
+
+.right-easy > p {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    width: 445px;
+    color: #36536B
+}
+
+.icon {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+    margin-bottom: 80px;
+}
+
+.icon > ul > li >img {
+    margin-bottom: 20px;
+}
+
+.icon > ul > li >h3 {
+    font-family: Public Sans;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 25px;
+    letter-spacing: -0.14px;
+    margin-bottom: 20px;
+    color: #36536B;
+}
+
+.icon > ul > li > p {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: -0.12px;
+    color: #36536B;
+}
+
+.footer-end {
+    background-color: #1B262F;
+    color: #fff;
+}
+
+.end {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+}
+
+.nav-header>a {
+    color: #fff;
+}
+
+
